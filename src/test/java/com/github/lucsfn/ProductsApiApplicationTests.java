@@ -1,10 +1,10 @@
-package io.github.cursodsousa.produtosapi;
+package com.github.lucsfn;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ProdutosApiApplicationTests {
+class ProductsApiApplicationTests {
 
 	@Test
 	void contextLoads() {
