@@ -1,0 +1,169 @@
+{
+  "info": {
+    "_postman_id": "f3fa59b8-195a-4f5e-95ce-e95de1d5b8a2",
+    "name": "ProductsAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44767032"
+  },
+  "item": [
+    {
+      "name": "POST PRODUCT",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Arroz\",\r\n    \"description\": \"Arroz 5 Kg\",\r\n    \"price\": 30\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET A PRODUCT BY ID",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Arroz\",\r\n    \"description\": \"Arroz 5 Kg\",\r\n    \"price\": 30\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/products/:id",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET A PRODUCT BY NAME",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Arroz\",\r\n    \"description\": \"Arroz 5 Kg\",\r\n    \"price\": 30\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/products?name=Arroz",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "products"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "Arroz",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE A PRODUCT BY ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Arroz\",\r\n    \"description\": \"Arroz 5 Kg\",\r\n    \"price\": 30\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/products/:id",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT (UPDATE) A PRODUCT",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Feijão\",\r\n    \"description\": \"Feijão 2 Kg\",\r\n    \"price\": 13\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/products/:id",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": "695881dc-4aa5-499b-8f47-996e5706d041"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
